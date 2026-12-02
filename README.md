@@ -4,7 +4,7 @@ A responsive personal portfolio showcasing my professional QA experience, techni
 
 ## Live website
 
-**Expected URL:** [harshverma002.github.io](https://harshverma002.github.io/) (available after successful GitHub Pages deployment).
+**Expected URL:** [harshverma002.github.io](https://harshverma002.github.io/)  
 
 ## About me
 
